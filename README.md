@@ -1,2 +1,10 @@
-# Live-Character-Counter-for-Textarea
-Build a web page that includes a textarea where the user can type text. Below or beside the textarea, display a character counter that updates immediately as the user types or deletes content. The counter should show the current number of characters entered, providing clear and instant feedback.
+Java Application
+======================
+This is a simple Java application. This application serves as a basic template for a console application using Java.
+
+# How to run?
+Open the terminal run run the following command to run the Java program 
+
+```sh
+java Main.java
+```
